@@ -7,7 +7,7 @@
   "registries": [
     {
       "kind": "git",
-      "baseline": "d39a46014596b6e83e1f84efbbe9bde1f7679154",
+      "baseline": "751622a6a06235adc5ae173265022bba0e88051f",
       "repository": "https://github.com/Azure/azure-sdk-vcpkg-betas",
       "packages": [
         "azure-core-amqp-cpp",
